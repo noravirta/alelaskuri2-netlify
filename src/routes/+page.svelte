@@ -16,7 +16,7 @@
 </script>
 
 <main>
-	<h1>Noran laskuri</h1>
+	<h1>Noran netlify laskuri</h1>
 
 	<label for="hinta">Hinta</label>
 	<input id="hinta" type="number" min="1" max={maxHinta} oninput={hintaTsekki} />
